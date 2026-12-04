@@ -1,5 +1,7 @@
 # Brassday Coffee
 
+[Open the live demo](https://abdallahatef2.github.io/brassday-coffee-react/)
+
 ![Desktop preview of Brassday Coffee](media/brassday-desktop.webp)
 
 [View the mobile portfolio screenshot](media/brassday-mobile.webp)
